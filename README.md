@@ -75,6 +75,16 @@ PIXBIT is developed in the open. Ideas, firmware, games and lesson plans are all
 - 💡 [Open an issue](https://github.com/Prateek-elec/PIXBIT/issues) with a feature idea or a game you'd build
 - 🔧 Send a pull request
 
+## More projects
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/esp-devboard-prateek"><img src="https://raw.githubusercontent.com/Prateek-elec/esp-devboard-prateek/main/docs/banner.png" alt="ESP32-C3 dev board"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/esp-devboard-prateek">ESP32-C3 dev board</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/hand-gesture-controlled-robot-espnow"><img src="https://raw.githubusercontent.com/Prateek-elec/hand-gesture-controlled-robot-espnow/main/docs/banner.png" alt="Gesture-controlled robot"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/hand-gesture-controlled-robot-espnow">Gesture-controlled robot</a></b></sub></td>
+<td width="33%" align="center"><a href="https://github.com/Prateek-elec/line-maze-solver-bot-pcb"><img src="https://raw.githubusercontent.com/Prateek-elec/line-maze-solver-bot-pcb/main/docs/banner.png" alt="Line & maze solver"/></a><br/><sub><b><a href="https://github.com/Prateek-elec/line-maze-solver-bot-pcb">Line & maze solver</a></b></sub></td>
+</tr>
+</table>
+
 ## License
 
 [MIT](LICENSE) © Prateek Sarkar
