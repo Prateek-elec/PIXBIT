@@ -75,6 +75,38 @@ PIXBIT is developed in the open. Ideas, firmware, games and lesson plans are all
 - 💡 [Open an issue](https://github.com/Prateek-elec/PIXBIT/issues) with a feature idea or a game you'd build
 - 🔧 Send a pull request
 
+## Applications
+
+- A hands-on kit to learn soldering, PCB assembly and embedded C/C++
+- Classroom or workshop project for STEM and electronics clubs
+- Platform to write your own small games and drivers on ESP32
+- Reference design for an ESP32 + display + battery + microSD handheld
+
+## FAQ
+
+<details><summary><b>Is this a Game Boy clone?</b></summary>
+
+No. It is an original ESP32 handheld designed for learning; you write or port your own games.
+
+</details>
+
+<details><summary><b>What do I need to build one?</b></summary>
+
+The PCB, the parts in the BOM, a soldering iron and a USB-C cable to flash the ESP32.
+
+</details>
+
+<details><summary><b>Can beginners do it?</b></summary>
+
+Yes. That is the point: each part of the hardware maps to something you program.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **ESP32 game console** · **DIY handheld console** · **ESP32 handheld** · **retro handheld PCB** · **open source game console** · **embedded systems learning kit** · **ESP32 TFT game** · **maker console**.
+
+
 ## More projects
 
 <table>
